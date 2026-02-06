@@ -27,4 +27,5 @@ We actively monitor this repo and will triage, respond to, and work on fixing re
 - **Website:** [llm-alchemi.io](https://llm-alchemi.io)
 - **Dashboard:** [app.llm-alchemi.io](https://app.llm-alchemi.io)
 - **Email:** [support@llm-alchemi.io](mailto:support@llm-alchemi.io)
+- **X (Twitter):** [x.com/llm_alchemi](https://x.com/llm_alchemi)
 - **LinkedIn:** [linkedin.com/company/llm-alchemi](https://www.linkedin.com/company/llm-alchemi)
